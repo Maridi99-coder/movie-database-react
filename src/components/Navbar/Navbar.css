@@ -1,0 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 10px 40px;
+  color: white;
+}
+
+.navbar-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e50914; /* Netflix Red */
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.1rem;
+}
+
+.nav-links a:hover {
+  color: #e50914;
+}
+
+.search-form input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.search-form button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border-radius: 5px;
+  border: none;
+  background-color: #e50914;
+  color: white;
+  cursor: pointer;
+}
